@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+<title id="title">Kuba Lewandowski</title><desc id="desc">Software development, cybersecurity and automotive technology.</desc>
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0a0e17"/><stop offset="1" stop-color="#171321"/></linearGradient>
+ <radialGradient id="blue"><stop stop-color="#315faa" stop-opacity=".65"/><stop offset="1" stop-color="#315faa" stop-opacity="0"/></radialGradient>
+ <radialGradient id="pink"><stop stop-color="#813d79" stop-opacity=".55"/><stop offset="1" stop-color="#813d79" stop-opacity="0"/></radialGradient>
+ <radialGradient id="green"><stop stop-color="#195e54" stop-opacity=".55"/><stop offset="1" stop-color="#195e54" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b6c8ef" stroke-opacity=".045"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="898" height="278" rx="19"/></clipPath>
+</defs>
+<g clip-path="url(#clip)"><rect width="900" height="280" fill="url(#base)"/><ellipse cx="160" cy="265" rx="390" ry="220" fill="url(#green)"/><ellipse cx="755" cy="25" rx="380" ry="235" fill="url(#pink)"><animate attributeName="cx" values="755;640;755" dur="12s" repeatCount="indefinite"/></ellipse><ellipse cx="455" cy="-50" rx="370" ry="200" fill="url(#blue)"/><rect width="900" height="280" fill="url(#grid)"/>
+<g fill="none" stroke="#9caade" stroke-opacity=".12"><path d="M-30 215 Q240 65 410 270 T960 40"/><path d="M-30 230 Q240 80 410 285 T960 55"/><path d="M-30 245 Q240 95 410 300 T960 70"/></g></g>
+<rect x="1" y="1" width="898" height="278" rx="19" fill="none" stroke="#45485d"/>
+<g font-family="Arial,Helvetica,sans-serif"><circle cx="30" cy="27" r="3" fill="#8fe6ca"/><text x="42" y="31" font-size="11" fill="#9ca8ba" letter-spacing="1.7">KUBALEW2115 / PROFILE</text><text x="870" y="31" text-anchor="end" font-size="11" fill="#9ca8ba">POLAND / PL</text>
+<text x="450" y="131" text-anchor="middle" font-size="53" font-weight="700" letter-spacing="-2" fill="#f1f3fc">Kuba Lewandowski</text>
+<text x="450" y="164" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="3.5" fill="#b7bbd0">SOFTWARE DEVELOPMENT STUDENT</text>
+<g font-size="12" text-anchor="middle" fill="#d5d9ea"><rect x="224" y="193" width="150" height="29" rx="14.5" fill="#141c2a" stroke="#445268"/><text x="299" y="212">Software development</text><rect x="382" y="193" width="129" height="29" rx="14.5" fill="#191b2a" stroke="#4b4965"/><text x="446.5" y="212">Cybersecurity</text><rect x="519" y="193" width="157" height="29" rx="14.5" fill="#211b2b" stroke="#594561"/><text x="597.5" y="212">Automotive technology</text></g>
+</g><g clip-path="url(#clip)"><path d="M-30 230 Q240 80 410 285 T960 55" stroke="#8fe6ca" stroke-width="2" fill="none" stroke-dasharray="46 1160"><animate attributeName="stroke-dashoffset" from="0" to="-1206" dur="10s" repeatCount="indefinite"/></path></g></svg>
